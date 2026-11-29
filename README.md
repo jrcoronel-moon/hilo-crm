@@ -18,6 +18,9 @@
 
 <p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
 
+<p align="center"><sub>Hilo is an independent open-source project. It is not affiliated with or related to hilo-crm.com, nor to any
+other SaaS app or service with a similar name.</sub></p>
+
 <p align="center">
   <img src="docs/img/hilo-agent.svg" width="760" alt="The tools you already use (inbox, Gmail, calendar, video calls, Drive, Docs, social media, forms) connect to the agent, and the agent records everything in Hilo over MCP.">
 </p>

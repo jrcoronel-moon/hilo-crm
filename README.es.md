@@ -18,6 +18,9 @@
 
 <p align="center"><a href="README.md">English</a> · <b>Español</b></p>
 
+<p align="center"><sub>Hilo es un proyecto open source independiente. No tiene relación con hilo-crm.com ni con otras aplicaciones o
+servicios SaaS de nombre parecido.</sub></p>
+
 <p align="center">
   <img src="docs/img/hilo-agente.svg" width="760" alt="Las herramientas que ya usás (buzón, Gmail, calendario, videoconferencia, Drive, Docs, redes, formularios) se conectan al agente, y el agente registra todo en Hilo por MCP.">
 </p>
